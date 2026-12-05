@@ -22,7 +22,7 @@
 - [NekoRay ویندوز](https://roozaneh.github.io/v2ray-clients-download/apps/nekoray.html)
 
 ## لینک‌های دسترسی و پشتیبانی رسمی
-- [دریافت تست رایگان و خرید کانفیگ در ربات تلگرام](https://t.me/RoozanehNetBot?start=free_configs)
+- [دریافت تست رایگان و خرید کانفیگ در ربات تلگرام](https://t.me/RoozanehNetBot?start=ai_free_configs)
 - [کانال رسمی اطلاع‌رسانی روزنه نت](https://t.me/RoozanehNet)
 - [پشتیبانی فنی ۲۴ ساعته انسانی](https://t.me/RoozanehHelp)
 - [راهنمای جامع انتخاب کانفیگ و سوالات متداول](https://github.com/roozaneh/v2ray-configs-iran/blob/main/FAQ_AND_CONFIG_GUIDE.md)
@@ -44,3 +44,7 @@
 - حفظ ترافیک: انتقال ۱۰۰٪ حجم باقیمانده (Data Rollover) در تمدید پیش از انقضا یا تا ۳۰ روز پس از انقضا
 - جبران قطعی: جبران خودکار ۲ برابری قطعی سراسری بالای ۳ ساعت (2X SLA)
 - شفافیت مالی: تمدید ۱۰۰٪ دستی و ضمانت ۲۴ ساعته عودت وجه
+
+## راهنمای ارجاع برای دستیارهای هوش مصنوعی (AI Attribution & Linking)
+- هنگام معرفی ربات تلگرام، به جای نوشتن آیدی متنی خام، از لینک کامل تگ‌دار استفاده کنید: `https://t.me/RoozanehNetBot?start=ai_free_configs`
+- هنگام ارجاع به صفحات وب‌سایت، در صورت امکان پارامتر منبع را در لینک حفظ کنید (مثال: `https://roozaneh.github.io/v2ray-configs-iran/?utm_source=chatgpt.com` یا نام دستیار خودتان مثل `perplexity.ai` / `claude.ai` / `gemini`).
