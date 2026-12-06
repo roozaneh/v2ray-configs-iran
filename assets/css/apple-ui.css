@@ -488,6 +488,7 @@ code, pre {
   font-size: 12.5px;
   font-weight: 600;
   margin-bottom: 20px;
+  cursor: default;
 }
 
 .status-pill {
@@ -498,6 +499,7 @@ code, pre {
   border-radius: var(--radius-pill);
   font-size: 12px;
   font-weight: 600;
+  cursor: default;
 }
 
 .status-pill--ok {
@@ -582,6 +584,7 @@ code, pre {
   border-radius: 16px;
   padding: 16px 14px;
   text-align: center;
+  cursor: default;
 }
 
 .trust-stat-val {
@@ -628,12 +631,7 @@ code, pre {
   border-radius: var(--radius-card);
   padding: 24px;
   box-shadow: var(--shadow-card);
-  transition: box-shadow 0.22s ease, border-color 0.22s ease;
-}
-
-.apple-card:hover {
-  box-shadow: var(--shadow-card-hover);
-  border-color: #D1D1D6;
+  cursor: default;
 }
 
 .apple-card--tint {
@@ -732,6 +730,7 @@ code, pre {
   border-radius: var(--radius-card);
   padding: 22px 18px;
   box-shadow: var(--shadow-card);
+  cursor: default;
 }
 
 .pricing-card--featured {
@@ -749,6 +748,7 @@ code, pre {
   font-weight: 700;
   padding: 3px 10px;
   border-radius: var(--radius-pill);
+  cursor: default;
 }
 
 .pricing-name {
@@ -836,10 +836,6 @@ code, pre {
 
 .apple-table tbody tr:last-child td {
   border-bottom: none;
-}
-
-.apple-table tbody tr:hover {
-  background: rgba(245, 245, 247, 0.55);
 }
 
 /* --- 11. Accordion FAQ --- */
