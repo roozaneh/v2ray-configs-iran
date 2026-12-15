@@ -3,7 +3,7 @@
 
 ## صفحات رسمی و اکوسیستم روزنه نت
 - [پورتال مرکزی روزنه نت](https://roozaneh.github.io/): صفحه اصلی، استعلام اشتراک و معرفی کل زیرساخت.
-- [پلتفرم لوکانِت (LooKaNet)](https://lookanet.app/): پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت.
+- [پورتال آموزشی روزنه نت](https://roozaneh.pages.dev/): پلتفرم تخصصی اینترنت آزاد مجموعه روزنه نت.
 - [کانفیگ V2Ray همراه اول و ایرانسل](https://roozaneh.github.io/v2ray-configs-iran/): کالبدشکافی فنی اپراتورها، معماری VLESS Reality و xhttp و تانل ملی.
 - [راهنمای خرید VPN و فیلترشکن](https://roozaneh.github.io/kharid-vpn-filter-shekan/): راهنمای خرید وی‌پی‌ان پایدار با تست رایگان ۲ گیگ ۴۸ ساعته.
 - [تانل اینترنت ملی و آی‌پی تمیز](https://roozaneh.github.io/iran-tunnel-v2ray-netmeli/): معماری سرورهای تانل ملی نیم‌بها و آی‌پی ثابت تمیز.
