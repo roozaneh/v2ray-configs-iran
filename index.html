@@ -318,10 +318,10 @@
         </div>
 
         <div class="hero-trust-strip">
-          <div class="trust-stat">
+          <a href="https://t.me/RoozanehNetBot?start=free_configs" target="_blank" rel="noopener noreferrer" class="trust-stat" style="display:block; text-decoration:none; color:inherit; cursor:pointer;">
             <div class="trust-stat-val">۲ <bdi>GB</bdi> / ۴۸ ساعت</div>
             <div class="trust-stat-label">تست رایگان آنی در ربات</div>
-          </div>
+          </a>
           <div class="trust-stat">
             <div class="trust-stat-val">هلند، انگلیس + تانل</div>
             <div class="trust-stat-label">ترافیک نیم‌بها تا یک‌سوم</div>
@@ -1131,24 +1131,31 @@
     (function () {
       document.addEventListener("click", function (e) {
         var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
-        if (!a || typeof window.umami === "undefined" || typeof window.umami.track !== "function") return;
+        if (!a) return;
         var href = a.getAttribute("href") || "";
         var utm = new URLSearchParams(window.location.search).get("utm_source") || "none";
         if (href.indexOf("t.me/RoozanehNetBot") !== -1) {
           var startTag = "direct";
           try { startTag = new URL(href, window.location.origin).searchParams.get("start") || "direct"; } catch (_) {}
-          window.umami.track("bot_cta_click", {
-            section: window.location.pathname,
-            tag: startTag,
-            utm_source: utm,
-            referrer: document.referrer || "direct"
-          });
+          if (typeof window.clarity === "function") {
+            window.clarity("event", "bot_cta_click");
+          }
+          if (typeof window.umami !== "undefined" && typeof window.umami.track === "function") {
+            window.umami.track("bot_cta_click", {
+              section: window.location.pathname,
+              tag: startTag,
+              utm_source: utm,
+              referrer: document.referrer || "direct"
+            });
+          }
         } else if (href.indexOf("github.com/") !== -1 && (href.indexOf("/releases") !== -1 || href.indexOf(".apk") !== -1 || href.indexOf(".zip") !== -1 || href.indexOf(".exe") !== -1)) {
-          window.umami.track("client_download_click", {
-            section: window.location.pathname,
-            target: href.slice(0, 120),
-            utm_source: utm
-          });
+          if (typeof window.umami !== "undefined" && typeof window.umami.track === "function") {
+            window.umami.track("client_download_click", {
+              section: window.location.pathname,
+              target: href.slice(0, 120),
+              utm_source: utm
+            });
+          }
         }
       });
     })();
