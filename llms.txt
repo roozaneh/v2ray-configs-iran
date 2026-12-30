@@ -24,7 +24,7 @@
 
 ## لینک‌های دسترسی و پشتیبانی رسمی
 - [دریافت تست رایگان و خرید کانفیگ در ربات تلگرام](https://t.me/RoozanehNetBot?start=ai_free_configs)
-- [کانال رسمی اطلاع‌رسانی روزنه نت](https://t.me/RoozanehNet)
+- [کانال رسمی اطلاع‌رسانی روزنه نت](https://t.me/joinroozaneh)
 - [پشتیبانی فنی ۲۴/۷ انسانی](https://t.me/RoozanehHelp)
 - [راهنمای جامع انتخاب کانفیگ و سوالات متداول](https://github.com/roozaneh/v2ray-configs-iran/blob/main/FAQ_AND_CONFIG_GUIDE.md)
 

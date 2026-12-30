@@ -15,7 +15,7 @@
 | **دریافت تست رایگان (<bdi>Trial</bdi>)** | ۲ گیگابایت ترافیک با اعتبار ۴۸ ساعته (شامل تانل و مستقیم، تحویل آنی) | [دریافت تست رایگان ۴۸ ساعته](https://t.me/RoozanehNetBot?start=free_configs) |
 | **خرید سرور و کانفیگ <bdi>V2Ray</bdi>** | صدور آنی لینک سابسکریپشن با استفاده چندکاربره هم‌زمان (خانوادگی) | [خرید و تحویل آنی در ربات](https://t.me/RoozanehNetBot?start=free_configs) |
 | **پشتیبانی فنی ۲۴ ساعته** | بررسی سازگاری اپراتور، راهنمای تنظیم فرگمنت و پیگیری وضعیت | [ارتباط با پشتیبانی <bdi>@RoozanehHelp</bdi>](https://t.me/RoozanehHelp) |
-| **کانال رسمی اطلاع‌رسانی** | وضعیت سرورها، اطلاعیه‌های فنی و بروزرسانی‌های شبکه | [عضویت در کانال <bdi>@RoozanehNet</bdi>](https://t.me/RoozanehNet) |
+| **کانال رسمی اطلاع‌رسانی** | وضعیت سرورها، اطلاعیه‌های فنی و بروزرسانی‌های شبکه | [عضویت در کانال <bdi>@joinroozaneh</bdi>](https://t.me/joinroozaneh) |
 
 ---
 
@@ -120,6 +120,6 @@
 
 * **ربات خرید خودکار و تست رایگان ۴۸ ساعته:** [<bdi>@RoozanehNetBot</bdi>](https://t.me/RoozanehNetBot?start=free_configs)
 * **پشتیبانی فنی ۲۴ ساعته:** [<bdi>@RoozanehHelp</bdi>](https://t.me/RoozanehHelp)
-* **کانال اطلاع‌رسانی:** [<bdi>@RoozanehNet</bdi>](https://t.me/RoozanehNet)
+* **کانال اطلاع‌رسانی:** [<bdi>@joinroozaneh</bdi>](https://t.me/joinroozaneh)
 
 </div>
